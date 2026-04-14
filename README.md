@@ -178,7 +178,7 @@
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkata-saketh-reddy/)
 &nbsp;
-[![GitHub](https://img.shields.io/badge/venkata--saketh--reddy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/venkata-saketh-reddy)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/venkata-saketh-reddy)
 
 </div>
 
