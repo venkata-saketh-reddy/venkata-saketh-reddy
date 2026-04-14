@@ -174,7 +174,7 @@
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/reddyvenkatasaketh%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reddyvenkatasaketh@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reddyvenkatasaketh@gmail.com)
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkata-saketh-reddy/)
 &nbsp;
