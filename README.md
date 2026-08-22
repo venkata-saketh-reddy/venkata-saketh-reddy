@@ -26,7 +26,7 @@
 
 | | |
 |---|---|
-| 🎓 | 1st Year CSIT Student @ **SRKR Engineering College, Bhimavaram** |
+| 🎓 | 2nd Year CSIT Student @ **SRKR Engineering College, Bhimavaram** |
 | 🧠 | Doing an **AIML course @ iHub, IIT Patna** |
 | 🚀 | Building full-stack web apps with React + Node.js |
 | 🌱 | Levelling up in Python · Machine Learning · REST APIs · System Design |
